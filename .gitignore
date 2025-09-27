@@ -4,3 +4,4 @@ __pycache__/
 # secrets
 .env
 config/openai_config.py
+.git-rewrite.txt
