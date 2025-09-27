@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+      
+      {
+        "name": "Python: Streamlit",
+        "type": "debugpy",
+        "request": "launch",
+        "program": "${workspaceFolder}/web_ui.py",   // 你的streamlit主文件路径
+        "args": [
+          "run", "web_ui.py"  // 启动Streamlit命令
+        ],
+        "env": {
+          "DEBUGPY": "1",  // 启用debugpy监听
+          "DEBUGPY_PORT": "5678",  // 设置端口
+          "DEBUGPY_WAIT": "1"   // 等待调试器附加
+        },
+        "justMyCode": false,
+        "console": "integratedTerminal"
+      }
+    ]
+  }
+  
